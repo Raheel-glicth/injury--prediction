@@ -1,0 +1,1 @@
+"""Injury Prediction Platform backend."""

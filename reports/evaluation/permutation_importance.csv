@@ -1,0 +1,209 @@
+feature,importance_mean,importance_std
+max km one day.2_delta1,0.2168488850248284,0.02621722768483176
+max km one day.1_delta1,0.15536194014095422,0.022389484696760224
+max exertion_delta1,0.15116700711924874,0.01688519551815456
+nr. rest days_delta1,0.11094417754723096,0.004558022306760514
+max km one day_delta1,0.08914565706367876,0.018168717020287356
+max exertion.1_delta1,0.08113571553471763,0.0161802936254854
+min recovery.1_delta1,0.07408771027632519,0.014032415783758167
+nr. days with interval session.2_delta1,0.07134952634722189,0.002643341355872337
+nr. rest days.2_delta1,0.06494767937251317,0.007153043597196709
+min exertion_delta1,0.054654864384603874,0.021169684068454896
+min recovery_delta1,0.052599000251193864,0.012165657946404574
+max exertion.2_delta1,0.052166041432814204,0.020800302944920426
+min recovery.2_delta1,0.04252099845027586,0.012597707366549065
+min exertion.2_delta1,0.0371893139279222,0.013034043276817443
+nr. days with interval session.1_delta1,0.03370160586425229,0.0012718023255814058
+min exertion.1_delta1,0.03125876086189377,0.013046445081001558
+max recovery.1_delta1,0.021635470780846995,0.005920827085576066
+total kms.1_delta1,0.021137938413853204,0.014265433873460213
+total kms_delta1,0.018870319925654265,0.007860180008680754
+max km Z3-4 one day_delta1,0.013104738772895868,0.0054479105028370405
+max km Z3-4 one day.1_delta1,0.01254686466911099,0.003746809026604274
+nr. sessions_delta1,0.010810334703464458,0.002800016097315761
+total km Z3-Z4-Z5-T1-T2.1_lag1,0.01039440345810172,0.010833687262991238
+nr. strength trainings.2_delta1,0.010068599306922332,0.0070646039135594755
+min training success.1_delta1,0.009283617146212559,0.003899899259274718
+total hours alternative training.2_delta1,0.008745796188544269,0.00553993124763589
+min training success_delta1,0.006398479000805646,0.0031514886576651207
+total km Z3-Z4-Z5-T1-T2.2_delta1,0.00604381322939993,0.006874389365756094
+min training success,0.006007046388725773,0.005433577900817122
+total km Z3-4_lag1,0.005376618211364337,0.008901927919181662
+total km Z5-T1-T2_delta1,0.004981769517540818,0.003862099033779449
+nr. sessions,0.004914856136230178,0.005433577900817121
+max recovery_delta1,0.004411444989990521,0.004825695118796608
+nr. rest days.1_delta1,0.004201252805127254,0.006581291304621051
+total km Z3-Z4-Z5-T1-T2_delta1,0.0034515821476587827,0.00544358592007805
+nr. sessions.2_delta1,0.0034467674464123523,0.006304124214468609
+max km one day,0.0033788981596544086,0.005242494428670222
+avg recovery.1_delta1,0.0028980777196647434,0.006460622080057427
+total km Z3-4_roll3,0.0027304756312389877,0.004729322522134628
+avg recovery.2_delta1,0.001387236055263702,0.008313129878784404
+min exertion.1,0.0012918379330592923,0.005115848602254661
+nr. strength trainings_delta1,0.001092190252495595,0.0032765707574867855
+total hours alternative training.1_delta1,0.001092190252495595,0.0032765707574867855
+total km Z5-T1-T2.1_delta1,0.00043950959981493566,0.0013185287994448068
+max km Z5-T1-T2 one day.1_delta1,0.00043950959981493566,0.0013185287994448068
+avg training success.1,0.00021975479990746783,0.0009578889651546538
+total km Z5-T1-T2_roll3,0.00021975479990746783,0.0009578889651546538
+min recovery.1,0.0,0.0
+nr. days with interval session_lag1,0.0,0.0
+max exertion,0.0,0.0
+avg exertion,0.0,0.0
+nr. strength trainings,0.0,0.0
+total hours alternative training,0.0,0.0
+max km Z5-T1-T2 one day,0.0,0.0
+total km Z5-T1-T2,0.0,0.0
+max km Z3-4 one day,0.0,0.0
+max km one day.1,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2).1",0.0,0.0
+total km Z3-4.1,0.0,0.0
+avg training success,0.0,0.0
+min recovery,0.0,0.0
+max recovery,0.0,0.0
+max training success,0.0,0.0
+avg recovery,0.0,0.0
+nr. sessions.2,0.0,0.0
+avg recovery.1,0.0,0.0
+max km Z5-T1-T2 one day.1,0.0,0.0
+total hours alternative training.1,0.0,0.0
+avg exertion.1,0.0,0.0
+nr. strength trainings.1,0.0,0.0
+min training success.1,0.0,0.0
+max training success.1,0.0,0.0
+total kms.2,0.0,0.0
+nr. rest days.2,0.0,0.0
+nr. rest days,0.0,0.0
+total kms,0.0,0.0
+total km Z3-Z4-Z5-T1-T2,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2)",0.0,0.0
+nr. days with interval session,0.0,0.0
+total km Z3-4,0.0,0.0
+nr. sessions_roll3,0.0,0.0
+total km Z3-Z4-Z5-T1-T2_roll3,0.0,0.0
+avg recovery_roll3,0.0,0.0
+max training success.2_lag1,0.0,0.0
+max recovery.2_delta1,0.0,0.0
+avg exertion_roll3,0.0,0.0
+total km Z5-T1-T2.2_lag1,0.0,0.0
+max km Z5-T1-T2 one day.2_lag1,0.0,0.0
+min training success.2_delta1,0.0,0.0
+total km Z5-T1-T2.1_lag1,0.0,0.0
+nr. sessions_lag1,0.0,0.0
+min recovery.2,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2)_lag1",0.0,0.0
+nr. rest days_lag1,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2)_delta1",0.0,0.0
+avg training success.2,0.0,0.0
+nr. strength trainings.2,0.0,0.0
+total hours alternative training.2,0.0,0.0
+max km Z5-T1-T2 one day.2,0.0,0.0
+max km Z3-4 one day.2,0.0,0.0
+total km Z3-4.2,0.0,0.0
+max exertion.2,0.0,0.0
+avg exertion.2,0.0,0.0
+avg recovery.2,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2).2",0.0,0.0
+nr. days with interval session.2,0.0,0.0
+total km Z3-Z4-Z5-T1-T2.2,0.0,0.0
+max recovery.1,0.0,0.0
+max km one day.2,0.0,0.0
+total km Z3-Z4-Z5-T1-T2_lag1,0.0,0.0
+total kms_lag1,0.0,0.0
+nr. days with interval session_delta1,0.0,0.0
+nr. rest days.1,0.0,0.0
+nr. sessions.1,0.0,0.0
+total km Z5-T1-T2.1,0.0,0.0
+max km Z3-4 one day.1,0.0,0.0
+nr. days with interval session.1,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2).1_lag1",0.0,0.0
+nr. strength trainings.1_lag1,0.0,0.0
+total hours alternative training.1_lag1,0.0,0.0
+avg training success_lag1,0.0,0.0
+avg training success_delta1,0.0,0.0
+min recovery_lag1,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2).1_delta1",0.0,0.0
+total km Z3-Z4-Z5-T1-T2.1_delta1,0.0,0.0
+max km one day.1_lag1,0.0,0.0
+total kms.1_lag1,0.0,0.0
+avg recovery_lag1,0.0,0.0
+max km Z3-4 one day.1_lag1,0.0,0.0
+total km Z3-4.1_delta1,0.0,0.0
+total km Z3-4.1_lag1,0.0,0.0
+nr. days with interval session.1_lag1,0.0,0.0
+min training success_lag1,0.0,0.0
+max recovery_lag1,0.0,0.0
+min exertion_lag1,0.0,0.0
+avg exertion_delta1,0.0,0.0
+nr. sessions.1_lag1,0.0,0.0
+avg exertion_lag1,0.0,0.0
+total hours alternative training_delta1,0.0,0.0
+total hours alternative training_lag1,0.0,0.0
+nr. strength trainings_lag1,0.0,0.0
+max km Z5-T1-T2 one day_lag1,0.0,0.0
+max km Z3-4 one day_lag1,0.0,0.0
+total km Z3-4_delta1,0.0,0.0
+max km one day_roll3,0.0,0.0
+min recovery.2_lag1,0.0,0.0
+avg training success.2_lag1,0.0,0.0
+avg training success.2_delta1,0.0,0.0
+avg exertion.2_delta1,0.0,0.0
+avg exertion.2_lag1,0.0,0.0
+min exertion.2_lag1,0.0,0.0
+total hours alternative training.2_lag1,0.0,0.0
+max exertion.2_lag1,0.0,0.0
+nr. sessions.2_lag1,0.0,0.0
+max exertion.1_lag1,0.0,0.0
+avg training success.1_delta1,0.0,0.0
+avg exertion.1_lag1,0.0,0.0
+min exertion.1_lag1,0.0,0.0
+nr. strength trainings.1_delta1,0.0,0.0
+avg training success.1_lag1,0.0,0.0
+nr. rest days.1_lag1,0.0,0.0
+total km Z3-4.2_delta1,0.0,0.0
+max km Z3-4 one day.2_lag1,0.0,0.0
+max km one day.2_lag1,0.0,0.0
+total km Z3-Z4-Z5-T1-T2.2_lag1,0.0,0.0
+"nr. tough sessions (effort in Z5, T1 or T2).2_lag1",0.0,0.0
+nr. days with interval session.2_lag1,0.0,0.0
+total km Z3-4.2_lag1,0.0,0.0
+max km Z5-T1-T2 one day.2_delta1,0.0,0.0
+nr. rest days.2_lag1,0.0,0.0
+max training success.1_delta1,0.0,0.0
+max recovery.1_lag1,0.0,0.0
+total kms.2_lag1,0.0,0.0
+max training success.1_lag1,0.0,0.0
+min recovery.1_lag1,0.0,0.0
+max km Z5-T1-T2 one day_delta1,-0.00038018080837742276,0.005449210818097707
+total km Z5-T1-T2.2_delta1,-0.0005378209576682891,0.0023443072041943384
+max exertion_lag1,-0.0005378209576682891,0.0023443072041943384
+avg recovery_delta1,-0.0006077890760939564,0.005438943756386361
+max km one day_lag1,-0.0006694069289489235,0.001593507224219802
+total kms_roll3,-0.0006694069289489235,0.001593507224219802
+max exertion.1,-0.0010756419153365782,0.0032269257460097347
+avg training success_roll3,-0.0010756419153365782,0.0032269257460097347
+avg recovery.1_lag1,-0.001338813857897847,0.0020450719484242453
+max recovery.2_lag1,-0.0014021191228885288,0.005184637598805697
+max training success_delta1,-0.0014773781846445678,0.0050408652573835895
+min training success.2,-0.0015619495008808216,0.002128578370748354
+total km Z5-T1-T2.2,-0.0016134628730048672,0.0038408098765584605
+total km Z3-Z4-Z5-T1-T2.1,-0.001785085143863796,0.0021862738749445013
+avg recovery.2_lag1,-0.0021512838306731565,0.004302567661346312
+total kms.1,-0.002231356429829745,0.002231356429829745
+total km Z5-T1-T2_lag1,-0.00268101725514342,0.005741138964049025
+max training success.2,-0.0026891047883414454,0.0046576661202841355
+nr. strength trainings.2_lag1,-0.0029007633587786684,0.002128578370748354
+min exertion.2,-0.003218651577430226,0.006008317011639021
+"nr. tough sessions (effort in Z5, T1 or T2).2_delta1",-0.0032188382128117087,0.005964280202739179
+nr. strength trainings_roll3,-0.0033470346447446175,0.0019324113531303084
+max km Z3-4 one day.2_delta1,-0.004016441573693541,0.001338813857897847
+avg exertion.1_delta1,-0.004612982437409952,0.0052378183057183985
+max training success_lag1,-0.004840388619014602,0.005351250962925989
+nr. sessions.1_delta1,-0.005411573159664817,0.003839976970605438
+min training success.1_lag1,-0.005906843910571979,0.0063422581436245766
+max recovery.2,-0.006453851492019469,0.0052695476770492
+max km Z5-T1-T2 one day.1_lag1,-0.0067714728020071835,0.006373551435231869
+total kms.2_delta1,-0.007606461749634657,0.00801548427164628
+max training success.2_delta1,-0.007695866474492485,0.005990732571842643
+min training success.2_lag1,-0.008201302514279663,0.004646494337243356
+min exertion,-0.009134868747162888,0.005111069839157153

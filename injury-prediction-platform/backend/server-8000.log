@@ -1,0 +1,27 @@
+INFO:     Started server process [13336]
+INFO:     Waiting for application startup.
+{"environment": "development", "event": "starting_application", "level": "info", "timestamp": "2026-08-16T15:08:28.583374Z"}
+{"model_path": "C:\\Users\\pc\\slleeppro\\models\\best_model.pkl", "event": "Loading ML model artifacts", "level": "info", "timestamp": "2026-08-16T15:08:28.618422Z"}
+{"model_name": "HistGradientBoosting", "n_features": 208, "threshold": 0.05, "event": "ML model loaded successfully", "level": "info", "timestamp": "2026-08-16T15:08:29.589887Z"}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57938 - "GET /api/v1/health HTTP/1.1" 200 OK
+C:\Users\pc\slleeppro\injury-prediction-platform\backend\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\pc\slleeppro\injury-prediction-platform\backend\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.11-64\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.11-64\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.11-64\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+{"probability": 0.0013, "prediction": 0, "risk_level": "low", "latency_ms": 30.71, "event": "Prediction generated", "request_id": "53ebf2e3-40f5-43f3-8744-563023466e00", "level": "info", "timestamp": "2026-08-16T15:08:42.283435Z"}
+{"prediction_id": "81e27eca-e343-44f1-bb67-5c93b18755e2", "risk_level": "low", "latency_ms": 30.82, "model_version": "HistGradientBoosting-v1.0.0", "event": "prediction_persisted", "request_id": "53ebf2e3-40f5-43f3-8744-563023466e00", "level": "info", "timestamp": "2026-08-16T15:08:42.296437Z"}
+INFO:     127.0.0.1:57944 - "POST /api/v1/predictions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57894 - "GET /api/v1/health HTTP/1.1" 200 OK

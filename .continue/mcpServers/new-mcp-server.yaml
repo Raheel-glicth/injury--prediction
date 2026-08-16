@@ -1,0 +1,12 @@
+name: Local Coding MCP
+version: 0.0.1
+schema: v1
+
+mcpServers:
+  - name: Project Filesystem
+    command: npx
+    args:
+      - -y
+      - "@modelcontextprotocol/server-filesystem"
+      - "D:\\Projects\\my-ai-project"
+    env: {}

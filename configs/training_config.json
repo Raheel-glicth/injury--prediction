@@ -1,0 +1,10 @@
+{
+  "target_column": "injury",
+  "athlete_id_column": "Athlete ID",
+  "time_column": "Date",
+  "primary_dataset": "data/raw/week_approach_maskedID_timeseries.csv",
+  "random_state": 42,
+  "n_outer_folds": 5,
+  "test_size_fraction": 0.2,
+  "threshold_strategy": "max_f1"
+}
